@@ -1,6 +1,16 @@
-# Data Structures and Algorithms
+<div align="center">
+
+# data-structures-algorithms
 
 Data structures and algorithms in Go, with runnable examples for linked lists, trees and sorting.
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+
+</div>
+
+---
 
 Each Go file is a small `main` program you can run on its own. The `.txt` files hold short notes for each topic.
 
